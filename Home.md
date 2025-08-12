@@ -1,4 +1,4 @@
-Welcome to the Museum Backend wiki!
+**Welcome to the Museum Backend wiki!**
 
 For notes on local development, please refer to Colby Communications official wiki:
 
